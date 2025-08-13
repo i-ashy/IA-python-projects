@@ -8,6 +8,7 @@ packages = [{ include = "proyecto_python", from = "src" }]
 
 [tool.poetry.dependencies]
 python = ">=3.11,<4.0"
+ollama = "^0.5.3"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "^8.0"
